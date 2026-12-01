@@ -1,6 +1,6 @@
 name: protocol_handler
 description: This plugin allows Flutter apps to register and handle custom protocols (i.e. deep linking).
-version: 0.3.0
+version: 0.3.1
 homepage: https://github.com/leanflutter/protocol_handler
 
 platforms:
@@ -21,7 +21,7 @@ environment:
 dependencies:
   flutter:
     sdk: flutter
-  nativeapi: ^0.6.2
+  nativeapi: ^0.6.3
 
 dev_dependencies:
   dependency_validator: ^3.0.0

@@ -1,5 +1,6 @@
-## Unreleased
+## 0.3.1
 
+* Require nativeapi 0.6.3 or later.
 * Fix iOS URL callbacks being lost after plugin registration: retain the lifecycle delegate through the Flutter registrar.
 * Add the complete NativeAPI migration guide and correct the Windows runner instructions.
 * Disable Flutter's built-in deep-link routing in the Android/iOS examples so the plugin owns incoming links.
